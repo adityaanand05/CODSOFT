@@ -3,6 +3,8 @@ import country_capitals
 import wikipedia
 
 print("Hydra: Hello! I am Hydra, your personal assistant. My master how can I help you today?")
+print("Write 'joke' for a joke, 'who is/what is [topic]' for info, or 'capital of [country]' for capitals.")
+print("Type 'exit', 'quit', or 'stop' to end the conversation.")
 
 userio = {
     "greeting": {
@@ -32,6 +34,10 @@ userio = {
     "python": {
         "keywords": ["what is python"],
         "response": "Python is a popular, beginner-friendly programming language."
+    },
+    "help": {
+        "keywords": ["help", "assist me", "support"],
+        "response": "Write 'joke' for a joke, 'who is/what is [topic]' for info, or 'capital of [country]' for capitals."
     }
 }
 

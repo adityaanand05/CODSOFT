@@ -1,0 +1,6 @@
+pyjokes
+wikipedia
+deepface
+numPy
+pandas
+scikit-learn
